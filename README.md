@@ -6,11 +6,7 @@ https://user-images.githubusercontent.com/43780137/158059050-481ffa30-e415-4156-
 [![MYSQL](https://img.shields.io/static/v1?label=mysql&message=8.0.10&color=blueviolet)](https://shields.io/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://shields.io/)
 
-### [🌐 Website](https://stackoverflow-clone-client.vercel.app)  |  [📹 Demo Video](https://www.youtube.com/watch?v=bUAAgfGOfYg)
-
-### API Hosted On
-- __[stackoverflow-clone-api.onrender.com](https://stackoverflow-clone-api.onrender.com) (Primary)__
-- __[stackoverflow-clone-backend.herokuapp.com](https://stackoverflow-clone-backend.herokuapp.com)__
+### [🌐 Website](https://stackoverflow-clone-client.vercel.app)  |  [📖 About the project](https://mayankaggarwal.com/post/stackoverflow-clone)  |  [📹 Demo Video](https://www.youtube.com/watch?v=bUAAgfGOfYg)
 
 As the name suggests, this project is a clone of a famous Q/A website for professional and enthusiast programmers built solely by me using a completely different stack.
 
@@ -108,6 +104,10 @@ _Follow the steps properly (manual or Docker) and you are good to go._
 ## Contributing
 
 - Go to `Contributing.md`
+
+## Author
+
+Built by [Mayank Aggarwal](https://mayankaggarwal.com). Read more about [the Stack Overflow clone](https://mayankaggarwal.com/post/stackoverflow-clone) and [his other work](https://mayankaggarwal.com/about).
 
 ## DEMO
 
